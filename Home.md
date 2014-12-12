@@ -1,8 +1,9 @@
 Welcome to the owasp-seraphimdroid wiki!
 
 Releases:
-https://play.google.com/store/apps/details?id=org.owasp.seraphimdroid
-https://github.com/nikolamilosevic86/owasp-seraphimdroid/releases/tag/v1.0
+
+Google play - https://play.google.com/store/apps/details?id=org.owasp.seraphimdroid
+Github - https://github.com/nikolamilosevic86/owasp-seraphimdroid/releases/tag/v1.0
 
 # About project
 OWASP Seraphimdroid is a privacy and security protection app for android devices. It enables users to protect their devices against malicious software, phishing SMS messages, execution of dangerous USSD codes. OWASP Seraphimdroid also enables users to keep their device safe from theft or loosing with its geofancing feature. OWASP Seraphimdroid has two aims:
