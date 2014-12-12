@@ -6,31 +6,18 @@
 
 Go to file->import->Existing android code into workspace
 
-Select android-sdk-folder ->extras->android->support->v7
-
-Select appcompat from the list.
-
-Similarly import google-play-service from android-sdk-folder->extras->google->google_play_service->libproject
-
-Select google-play-services_lib.
-
-Import these two projects, then add these to project library as folllows.
-
-
-
-Go to properties of the project.
-
-Then go to Android
-
-Click add button
-
-Add these projects as libraries.
-
-Build workspace
-
-Done.
-
-Start digging.
+* Select android-sdk-folder ->extras->android->support->v7
+* Select appcompat from the list.
+* Similarly import google-play-service from android-sdk-folder->extras->google->google_play_service->libproject
+* Select google-play-services_lib.
+* Import these two projects, then add these to project library as folllows.
+* Go to properties of the project.
+* Then go to Android
+* Click add button
+* Add these projects as libraries.
+* Build workspace
+* Done.
+* Start digging.
 
 
 
