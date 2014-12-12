@@ -1,6 +1,6 @@
 Welcome to the owasp-seraphimdroid wiki!
 
-Releases:
+## Releases:
 
 Google play - https://play.google.com/store/apps/details?id=org.owasp.seraphimdroid
 Github - https://github.com/nikolamilosevic86/owasp-seraphimdroid/releases/tag/v1.0
