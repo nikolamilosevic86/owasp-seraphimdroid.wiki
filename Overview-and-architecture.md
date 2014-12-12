@@ -72,7 +72,7 @@ Implementation detail for each fragment is given below.
 
 Permission scanner scans permission for all the installed application, for that, it need to get the list of all the installed application. PackageManager class provides the required method for that
 
-List < ApplicationInfo> appList = getActivity().getPackageManager().packageManager.getInstalledApplication(PackageManager.GET_META_DATA);
+    List < ApplicationInfo> appList = getActivity().getPackageManager().packageManager.getInstalledApplication(PackageManager.GET_META_DATA);
 
 appList stores the information of all the installed application, then for each item in the list permission are fetched and the details for these permissions are retrieved from the database using a custom class PermissionGetter and weight sum is calculated which is used to determine the danger level for the permission. All this task is performed in a separate thread using class AsyncTask.
 
@@ -107,8 +107,8 @@ The password activity is implemented as given below.
 ## Password Activity
 
 The password prompt is implemented using a separate activity and is displayed each SeraphimDroid is started or a locked app is started. The password is stored in the database in the form of byte array, which is actually the SHA256 hashed passcode string. Java provides the required method to hash the string
-MessageDigest digest = MessageDigest.getInstance("SHA-256");
-hash = digest.digest(passwordConfirm.getBytes("UTF-8"));  
+    MessageDigest digest = MessageDigest.getInstance("SHA-256");
+    hash = digest.digest(passwordConfirm.getBytes("UTF-8"));  
 hash is then stored in the Database.
 
 Whenever the user enters the password it is validated by getting the byte array from the database and comparing it with the string hash of the passcode entered by the user. If they match password is confirmed and access is granted.
@@ -129,7 +129,6 @@ The Geo-fencing requires user to enable the service first but if the user forget
 The main methods responsible for performing the remote actions are:
 
     devicePolicyManager.wipeData (0);
-
     devicePolicyManager.lockNow ();
 
 For sending current location, current location is fetched using GPSTracker, and using SMSManager API a SMS is sent to the secure number that user believes could be reached in case the user’s device is stolen. The secret code is stored in application preferences which is retrieved each time is a new message is received to check if the message contains the secret code.
