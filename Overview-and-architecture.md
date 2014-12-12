@@ -105,7 +105,8 @@ The flow chart for the process is shown in the diagram.
 The password activity is implemented as given below.
 
 ## Password Activity
-	The password prompt is implemented using a separate activity and is displayed each SeraphimDroid is started or a locked app is started. The password is stored in the database in the form of byte array, which is actually the SHA256 hashed passcode string. Java provides the required method to hash the string
+
+The password prompt is implemented using a separate activity and is displayed each SeraphimDroid is started or a locked app is started. The password is stored in the database in the form of byte array, which is actually the SHA256 hashed passcode string. Java provides the required method to hash the string
 MessageDigest digest = MessageDigest.getInstance("SHA-256");
 hash = digest.digest(passwordConfirm.getBytes("UTF-8"));  
 hash is then stored in the Database.
@@ -127,8 +128,8 @@ As this service requires a working GPS, a prompt is made if GPS is unavailable a
 The Geo-fencing requires user to enable the service first but if the user forgets to enable the service he could still lock or wipe data of his phone using remote wipe. Remote wipe uses the same locking mechanism of DevicePolicyManager. It uses the same broadcast receiver created for received SMSs. The receiver checks the message for the secret code set by the user, if the message contains the secret code, it activates the remote services and locks the device and if enabled wipes the user data from the device.
 The main methods responsible for performing the remote actions are:
 
-devicePolicyManager.wipeData (0);
+    devicePolicyManager.wipeData (0);
 
-devicePolicyManager.lockNow ();
+    devicePolicyManager.lockNow ();
 
 For sending current location, current location is fetched using GPSTracker, and using SMSManager API a SMS is sent to the secure number that user believes could be reached in case the user’s device is stolen. The secret code is stored in application preferences which is retrieved each time is a new message is received to check if the message contains the secret code.
