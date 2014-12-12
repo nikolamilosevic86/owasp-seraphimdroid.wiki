@@ -1,8 +1,8 @@
 ## Requirement
 
--Android Support Library
--Google Play Services
--Download these libraries using android-sdk-manager. After downloading follow these steps
+*Android Support Library
+*Google Play Services
+*Download these libraries using android-sdk-manager. After downloading follow these steps
 
 Go to file->import->Existing android code into workspace
 
