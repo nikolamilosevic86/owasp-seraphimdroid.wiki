@@ -29,8 +29,8 @@ You need to generate the SHA1 for your eclipse, to do that enter this command
 
 ### For windows
 
-keytool -list -alias -keystore "C:\Documents and Settings\Administrator.android\debug.keystore" -storepass android -keypass android
+keytool -list -v -keystore "%USERPROFILE%\.android\debug.keystore" -alias androiddebugkey -storepass android -keypass android
 
-### for linux
+### for Linux
 
 keytool -list -alias -keystore "~.android\debug.keystore" -storepass android -keypass android
