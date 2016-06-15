@@ -33,4 +33,4 @@ keytool -list -v -keystore "%USERPROFILE%\.android\debug.keystore" -alias androi
 
 ### for Linux
 
-keytool -list -alias -keystore "~.android\debug.keystore" -storepass android -keypass android
+keytool -list -v -alias androiddebugkey -keystore "~/.android/debug.keystore" -storepass android -keypass android
