@@ -1,0 +1,1 @@
+Get it from the [Play Store](https://play.google.com/store/apps/details?id=org.owasp.seraphimdroid)
