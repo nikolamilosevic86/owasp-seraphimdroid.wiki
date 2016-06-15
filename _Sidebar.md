@@ -1,4 +1,4 @@
-# Project Links
+### Project Links
 
 * [Project Home](https://www.owasp.org/index.php/OWASP_SeraphimDroid_Project)
 * Get it on [Google Play Store](https://play.google.com/store/apps/details?id=org.owasp.seraphimdroid)
