@@ -6,7 +6,7 @@ Follow the steps [here](https://developers.google.com/maps/documentation/android
 You need to generate the SHA1 for your Android Studio, to do that use keytool command:
 
 ###### Windows
-    keytool -list -v -keystore "%USERPROFILE%\\.android\\debug.keystore" -alias androiddebugkey -storepass android -keypass android
+    keytool -list -v -keystore "%USERPROFILE%\.android\debug.keystore" -alias androiddebugkey -storepass android -keypass android
 
 ###### Linux / Mac OS X
     keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -storepass android -keypass android
