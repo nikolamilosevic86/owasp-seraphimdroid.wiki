@@ -15,5 +15,5 @@
 
 ### External Resources
 * Sister Project - [owasp-educate](https://github.com/addiittya2006/owasp-educate)
-* [Knowledge Base Editor](educate-seraphimdroid.rhcloud.com)
+* [Knowledge Base Editor](http://educate-seraphimdroid.rhcloud.com)
 * [Guide for API](https://github.com/addiittya2006/owasp-educate/wiki)
